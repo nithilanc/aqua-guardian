@@ -10,6 +10,7 @@ import UsageChart from "@/components/UsageChart";
 import LeakAlerts from "@/components/LeakAlerts";
 import AIInsights from "@/components/AIInsights";
 import MotorControl from "@/components/MotorControl";
+import Header from "@/components/Header";
 
 const Index = () => {
   const [waterLevel, setWaterLevel] = useState(75);
@@ -30,30 +31,7 @@ const Index = () => {
 
   return (
     <div className="min-h-screen bg-background">
-      {/* Header */}
-      <header className="border-b border-border bg-card">
-        <div className="container mx-auto px-4 py-4">
-          <div className="flex items-center justify-between">
-            <div className="flex items-center gap-3">
-              <div className="h-10 w-10 rounded-xl bg-water-gradient flex items-center justify-center">
-                <Droplets className="h-6 w-6 text-white" />
-              </div>
-              <div>
-                <h1 className="text-2xl font-bold text-foreground">AquaSmart</h1>
-                <p className="text-sm text-muted-foreground">AI Water Management</p>
-              </div>
-            </div>
-            <div className="flex items-center gap-3">
-              <Button variant="ghost" size="icon" className="relative">
-                <Bell className="h-5 w-5" />
-                <span className="absolute -top-1 -right-1 h-4 w-4 rounded-full bg-destructive text-[10px] font-bold text-white flex items-center justify-center">
-                  3
-                </span>
-              </Button>
-            </div>
-          </div>
-        </div>
-      </header>
+      <Header />
 
       <main className="container mx-auto px-4 py-6 space-y-6">
         {/* Status Overview Cards */}
