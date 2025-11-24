@@ -4,7 +4,7 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Progress } from "@/components/ui/progress";
-import { Droplets, Gauge, AlertTriangle, TrendingUp, Power, Bell, Activity, Calendar } from "lucide-react";
+import { Droplets, Gauge, AlertTriangle, TrendingUp, Power, Bell, Activity, Calendar, Waves, Sparkles } from "lucide-react";
 import WaterTankGauge from "@/components/WaterTankGauge";
 import UsageChart from "@/components/UsageChart";
 import LeakAlerts from "@/components/LeakAlerts";
@@ -35,7 +35,7 @@ const Index = () => {
 
       <main className="container mx-auto px-4 py-6 space-y-6">
         {/* Status Overview Cards */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-4">
           <Card className="p-6 bg-card shadow-soft">
             <div className="flex items-center justify-between">
               <div>
@@ -106,6 +106,29 @@ const Index = () => {
             <Button variant="outline" className="w-full mt-4" size="sm">
               View Controls
             </Button>
+          </Card>
+
+          <Card className="p-6 bg-gradient-to-br from-primary/10 via-secondary/10 to-accent/10 shadow-soft border-primary/20">
+            <div className="flex items-center gap-2 mb-3">
+              <Waves className="h-5 w-5 text-primary" />
+              <p className="text-sm font-semibold text-foreground">Fun Activities</p>
+            </div>
+            <div className="space-y-3">
+              <div className="flex items-start gap-2">
+                <Sparkles className="h-4 w-4 text-secondary mt-0.5 flex-shrink-0" />
+                <div>
+                  <p className="text-sm font-medium text-foreground">Water Balloon Toss</p>
+                  <p className="text-xs text-muted-foreground">Challenge your friends!</p>
+                </div>
+              </div>
+              <div className="flex items-start gap-2">
+                <Sparkles className="h-4 w-4 text-accent mt-0.5 flex-shrink-0" />
+                <div>
+                  <p className="text-sm font-medium text-foreground">DIY Water Fountain</p>
+                  <p className="text-xs text-muted-foreground">Build & create together</p>
+                </div>
+              </div>
+            </div>
           </Card>
         </div>
 
